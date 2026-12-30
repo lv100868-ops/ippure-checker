@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">IPPure 检测</string>
+    <string name="subtitle">数据源：my.ippure.com/v1/info · 下拉刷新</string>
+</resources>

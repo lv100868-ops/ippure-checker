@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.IPPureChecker" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="android:statusBarColor">@color/surface_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
